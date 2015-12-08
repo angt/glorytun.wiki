@@ -1,6 +1,4 @@
-# Bench EG-30
-
-iperf3 between 2 EG-30 (500 Mbits/sec) with Glorytun 0.0.12:
+iperf3 TCP between 2 EG-30 (500 Mbits/sec) with Glorytun 0.0.12:
 
     Connecting to host 192.168.99.2, port 5201
     [  4] local 192.168.99.1 port 56980 connected to 192.168.99.2 port 5201
