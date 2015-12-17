@@ -5,7 +5,7 @@ Server:
     # sysctl -w net.ipv4.ip_forward=1
     # DEV=$(ip route | sed -n 's/.*default.*dev \([^ ]\+\).*/\1/p')
     # iptables -t nat -A POSTROUTING -s 192.168.99.0/24 -o ${DEV} -j MASQUERADE
-    # glorytun daemon listener 2> gt.log
+    # glorytun daemon listener dev glorytun 2> gt.log
     tun name: glorytun
     new secret key: SERVER_KEY
     # ip addr add 192.168.99.2 peer 192.168.99.1 dev glorytun
@@ -14,7 +14,7 @@ Server:
 Client:
 
     # echo SERVER_KEY > server.key
-    # glorytun daemon host SERVER_IP keyfile server.key 2> gt.log
+    # glorytun daemon dev glorytun host SERVER_IP keyfile server.key 2> gt.log
     tun name: glorytun
     # ip addr add 192.168.99.1 peer 192.168.99.2 dev glorytun
     # ip link set glorytun up
