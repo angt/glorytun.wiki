@@ -1,5 +1,3 @@
-## Mini HowTo
-
 Glorytun does not touch the configuration of its network interface (except for the MTU),
 It is up to the user to do it according to the tools available
 on his system (systemd-networkd, netifd, ...).
