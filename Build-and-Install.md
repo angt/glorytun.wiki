@@ -18,4 +18,4 @@ Finally, to install the stripped binary, call:
 
 This will install the binary in `/usr/bin` by default.
 
-As usual you can use option `CC`, `INSTALL`, `prefix`, `rundir` and `DESTDIR` to adapt to your use-cases.   
+As usual you can use options `CC`, `INSTALL`, `prefix`, `rundir` and `DESTDIR` to adapt to your use-cases.   
