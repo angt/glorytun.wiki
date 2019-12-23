@@ -1,0 +1,1 @@
+Using glorytun with dual isp configuration
