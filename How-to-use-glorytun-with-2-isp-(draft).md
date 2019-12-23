@@ -1,6 +1,8 @@
-# Example for using Glorytun with dual isp configuration (draft)
+# Example for using Glorytun with dual ISP client configuration (draft)
 
-**Prepare:**
+In this article, i will not touch on many issues on client/server optimization, security, i will write only the basic and most necessary (important) instructions for create a tunnel connection with glorytun with two ISP at the same time and checking its performance.
+
+**Prepare**
 
 Client (Router) and Server (VPS) using Ubuntu LTE 18.04 x64, you may use other linux distro's
 
