@@ -1,4 +1,4 @@
-# Example for using Glorytun with dual ISP client configuration for fault tolerance and load balance (draft)
+# Example for using Glorytun with dual ISP client configuration for fault tolerance and load balance
 
 In this article, i will not touch on many issues on client/server optimization, security, i will write only the basic and most necessary (important) instructions for create a tunnel connection with Glorytun with 2 ISP at the same time, nevertheless, i will describe the main points for troubleshooting and checking its performance.
 
