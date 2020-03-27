@@ -4,22 +4,22 @@ Which can be installed on a wide variety of systems.
 Linux is the platform of choice but the code is standard so it should be easily ported on other POSIX systems.
 It was successfully tested on OpenBSD, FreeBSD and MacOS.
 
-# Linux
+### Linux
 
 Download the binary of the release you want [here](https://github.com/angt/glorytun/releases).
-For example if you want to install glorytun 0.2.2 on x86_64:
+For example if you want to install glorytun 0.3.4 on x86_64:
 
-    $ wget https://github.com/angt/glorytun/releases/download/v0.2.2/glorytun-0.2.2-x86_64-linux-musl.bin
-    $ chmod +x glorytun-0.2.2-x86_64-linux-musl.bin
-    $ ./glorytun-0.2.2-x86_64-linux-musl.bin version
-    0.2.2
+    $ wget https://github.com/angt/glorytun/releases/download/v0.3.4/glorytun-0.3.4-x86_64-linux-musl.bin
+    $ chmod +x glorytun-0.3.4-x86_64-linux-musl.bin
+    $ ./glorytun-0.3.4-x86_64-linux-musl.bin version
+    0.3.4
 
 It is really easy to get a working glorytun without being root.
 The only required capability is `CAP_NET_ADMIN`:
 
-    $ sudo setcap cap_net_admin=ep glorytun-0.2.2-x86_64-linux-musl.bin version
+    $ sudo setcap cap_net_admin=ep glorytun-0.3.4-x86_64-linux-musl.bin version
 
-# Unix-like systems or exotic architectures
+### Unix-like systems or exotic architectures
 
 You will need `git`, `make`, `gcc` (or `clang`) and `libsodium`:
 To build and install the latest stable version from GitHub:
@@ -37,6 +37,16 @@ Finally, to install the stripped binary, call:
 
 This will install the stripped binary in `/usr/bin` by default.
 
-As usual you can use options `CC`, `INSTALL`, `prefix` and `DESTDIR` to adapt to your use-cases.
+As usual you can use options `CC`, `prefix` and `DESTDIR` to adapt to your use-cases.
 
+### Cross-building a static binary
 
+If you have a specific toolchain, like for example `mips-linux-musl`,
+building a static binary is easy as:
+
+    $ git clone https://github.com/angt/glorytun --recursive --branch stable
+    $ cd glorytun
+    $ ./sodium.sh mips-linux-musl
+    $ make X=mips-linux-musl
+
+Enjoy!

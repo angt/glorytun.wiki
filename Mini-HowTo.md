@@ -29,3 +29,7 @@ Let's say you have an ADSL link that can do 1Mbit upload and 20Mbit download the
 
 Again, to check if your path is working, you can watch its status with `glorytun path`.
 You should now be able to ping your server with `ping 10.0.1.1`.
+
+A simple IP masquerade on the server side should be enough to give you access to Internet from your tunnel:
+
+    # iptables -w -t nat -A POSTROUTING -o <WAN_IFACE> -s 10.0.1.2 -j MASQUERADE

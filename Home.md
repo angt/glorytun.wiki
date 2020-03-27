@@ -2,7 +2,20 @@
 
 Glorytun is a small, simple and secure VPN over [mud](https://github.com/angt/mud).
 
+## Compatibility
+
+Glorytun only depends on [libsodium](https://github.com/jedisct1/libsodium) version >= 1.0.4.
+Which can be installed on a wide variety of systems.
+
+Linux is the platform of choice but the code is standard so it should be easily ported on other posix systems.
+It was successfully tested on OpenBSD, FreeBSD and MacOS.
+
+IPv4 and IPv6 are supported.
+On Linux you can have both at the same time by binding `::`.
+
 ## Features
+
+The key features of Glorytun come directly from mud:
 
  * **Fast and highly secure**
 
@@ -32,3 +45,7 @@ Glorytun is a small, simple and secure VPN over [mud](https://github.com/angt/mu
    As it is critical, Glorytun will try to setup it correctly by guessing its value.
    It doesn't rely on Next-hop MTU to avoid ICMP black holes.
    In asymmetric situations the minimum MTU is selected.
+
+---
+
+For feature requests and bug reports, please create an [issue](https://github.com/angt/glorytun/issues).
